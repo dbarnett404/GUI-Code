@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/22"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="isc.TemperatureConverterController"
+      spacing="10">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Enter Temperature:"/>
+    <TextField fx:id="inputField" promptText="Example: 25"/>
+    <Button text="Convert to Fahrenheit" onAction="#handleToFahrenheit"/>
+    <Button text="Convert to Celsius" onAction="#handleToCelsius"/>
+    <Label fx:id="resultLabel" text="Result will appear here"/>
+</VBox>
